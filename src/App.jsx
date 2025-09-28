@@ -9,6 +9,7 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import RoleBasedRoute from "./components/RoleBasedRoute";
 import AdminDashboardPage from "./pages/admin/AdminDashboardPage";
 import TicketStatisticsPage from "./pages/admin/TicketStatisticsPage";
+import UserStatisticsPage from "./pages/admin/UserStatisticsPage";
 import AccessDeniedPage from "./pages/AccessDeniedPage";
 
 // Ticketing System Pages
@@ -185,7 +186,7 @@ function App() {
               />
 
               <Route
-                path="users"
+                path="ticket-statistics"
                 element={
                   <RoleBasedRoute
                     allowedRoles={["admin"]}
@@ -194,6 +195,24 @@ function App() {
                     <TicketStatisticsPage />
                   </RoleBasedRoute>
                 }
+              />
+
+              <Route
+                path="user-statistics"
+                element={
+                  <RoleBasedRoute
+                    allowedRoles={["admin"]}
+                    fallbackPath="/access-denied"
+                  >
+                    <UserStatisticsPage />
+                  </RoleBasedRoute>
+                }
+              />
+
+              {/* Keep old route for backward compatibility */}
+              <Route
+                path="users"
+                element={<Navigate to="/admin/user-statistics" replace />}
               />
 
               {/* Admin Ticket Management Routes */}

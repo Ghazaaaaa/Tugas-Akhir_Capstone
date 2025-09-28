@@ -187,7 +187,7 @@ const ContactsPage = () => {
                 Kontak Dosen
               </h1>
               <p className="text-gray-600 text-lg">
-                Temukan dosen berdasarkan bidang keahlian yang Anda butuhkan
+                Temukan dosen berdasarkan Bidang Keahlian yang Anda butuhkan
               </p>
             </div>
           </div>
@@ -510,7 +510,7 @@ const ContactsPage = () => {
                 className="bg-white/80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:scale-105 border border-gray-100 group"
               >
                 {/* Profile Image dengan gradient background */}
-                <div className="relative h-48 bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 flex items-center justify-center overflow-hidden">
+                <div className="relative h-48 bg-gradient-to-br from-blue-500 via-blue-600 to-indigo-600 flex items-center justify-center overflow-hidden">
                   <div className="absolute inset-0 bg-black/10"></div>
                   {contact.photoBase64 ? (
                     <img
@@ -553,7 +553,7 @@ const ContactsPage = () => {
                           .map((keahlian, index) => (
                             <span
                               key={index}
-                              className="inline-block px-3 py-1.5 bg-gradient-to-r from-blue-100 to-purple-100 text-blue-800 text-xs font-semibold rounded-full border border-blue-200 hover:shadow-md transition-shadow duration-300"
+                              className="inline-block px-3 py-1.5 bg-gradient-to-r from-slate-100 to-gray-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200 hover:shadow-md hover:bg-gradient-to-r hover:from-slate-200 hover:to-gray-200 transition-all duration-300"
                             >
                               {keahlian.trim()}
                             </span>
@@ -597,9 +597,9 @@ const ContactsPage = () => {
 
                     {contact.office && (
                       <div className="flex items-center group/item">
-                        <div className="bg-gradient-to-br from-purple-100 to-purple-200 p-2 rounded-xl mr-3 group-hover:item:scale-110 transition-transform duration-300">
+                        <div className="bg-gradient-to-br from-emerald-100 to-emerald-200 p-2 rounded-xl mr-3 group-hover:item:scale-110 transition-transform duration-300">
                           <svg
-                            className="h-4 w-4 text-purple-600"
+                            className="h-4 w-4 text-emerald-600"
                             fill="none"
                             stroke="currentColor"
                             viewBox="0 0 24 24"
@@ -627,7 +627,7 @@ const ContactsPage = () => {
                 </div>
 
                 {/* Decorative bottom border */}
-                <div className="h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500"></div>
+                <div className="h-1 bg-gradient-to-r from-blue-500 via-blue-600 to-indigo-600"></div>
               </div>
             ))}
           </div>

@@ -557,7 +557,7 @@ const DashboardPage = () => {
                       Manage Tickets
                     </Link>
                     <Link
-                      to="/admin/faq"
+                      to="/admin/faqs"
                       className="block w-full hover:bg-white hover:text-green-600 hover:scale-105 hover:border hover:border-green-600 transition-all duration-300  text-center bg-green-600 text-white py-2 px-4 rounded-lg"
                     >
                       Manage FAQs

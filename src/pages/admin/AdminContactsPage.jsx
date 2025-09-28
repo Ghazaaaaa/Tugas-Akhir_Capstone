@@ -967,8 +967,7 @@ const AdminContactsPage = () => {
         {/* Stats */}
         <div className="bg-white p-4 md:p-6 rounded-lg shadow-md mb-8">
           <p className="text-gray-600 text-lg">
-            Total: {contacts.length} kontak | Menampilkan:{" "}
-            {filteredContacts.length} kontak
+            Total: {contacts.length} kontak
           </p>
         </div>
 
@@ -1022,13 +1021,13 @@ const AdminContactsPage = () => {
                   <div className="flex flex-col space-y-2 ml-4">
                     <button
                       onClick={() => openEditModal(contact)}
-                      className="px-3 py-2 bg-blue-600 text-white text-xs font-medium rounded-lg hover:bg-blue-700 hover:scale-95 duration-300 transition-all hover:shadow-lg"
+                      className="px-3 py-2 bg-blue-600 text-white text-xs font-medium rounded-lg hover:bg-white border-1 hover:text-blue-500 hover:scale-95 duration-300 transition-all hover:shadow-lg"
                     >
                       Edit
                     </button>
                     <button
                       onClick={() => openDeleteModal(contact)}
-                      className="px-3 py-2 bg-red-600 text-white text-xs font-medium rounded-lg hover:bg-red-700 hover:scale-95 duration-300 transition-all hover:shadow-lg"
+                      className="px-3 py-2 bg-red-600 text-white text-xs font-medium rounded-lg hover:bg-white hover:text-red-600 border-1 hover:scale-95 duration-300 transition-all hover:shadow-lg"
                     >
                       Hapus
                     </button>
