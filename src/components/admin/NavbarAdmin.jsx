@@ -235,7 +235,7 @@ const NavbarAdmin = () => {
             {/* Desktop Menu */}
             <div className="flex items-center">
               <div className="hidden md:flex items-center gap-x-1">
-                <span className="mr-4">Hello, {getDisplayName()}</span>
+                <span className="mr-4 font-bold">Hello, {getDisplayName()}</span>
 
                 {/* Add NotificationSystem component */}
                 <div className="mr-4">

@@ -293,9 +293,6 @@ const EnhancedAnalytics = ({ tickets = [], users = [] }) => {
     <div className="bg-white rounded-lg shadow-md p-6 mb-6">
       {/* Enhanced Header with Date Range Filters */}
       <div className="flex flex-col space-y-4 mb-6">
-        <h2 className="text-lg md:text-xl font-bold text-gray-800">
-          Analisis Tiket
-        </h2>
 
         {/* Export Buttons */}
         <div className="flex space-x-2">
@@ -517,7 +514,7 @@ const EnhancedAnalytics = ({ tickets = [], users = [] }) => {
                 });
                 setDateError("");
               }}
-              className="w-full px-4 py-2 text-sm bg-gray-100 text-gray-700 hover:bg-gray-200 rounded-md transition-colors duration-200">
+              className="w-full px-4 py-2 text-sm bg-gray-100 text-gray-700 hover:bg-gray-200 rounded-md font-semibold hover:scale-95 transition-all duration-300 hover:shadow-xl">
               Reset
             </button>
           </div>
